@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 250,
-    "timeDay": 166,
-    "timeWeek": 227,
+    "timeDay": 69,
+    "timeWeek": 204,
     "timeMonth": 228,
     "timeYear": 227,
     "dailyMinutesDown": {
@@ -25,10 +25,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/sahachai.thddns.net.ico",
     "slug": "minecraft-server-6365-6366",
     "status": "down",
-    "uptime": "1.15%",
+    "uptime": "1.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "0.00%",
+    "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 1030,
     "timeDay": 0,
@@ -36,7 +36,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-30": 458,
+      "2026-12-01": 931,
+      "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
@@ -399,8 +400,7 @@
       "2025-12-05": 1440,
       "2025-12-04": 1440,
       "2025-12-03": 1440,
-      "2025-12-02": 1440,
-      "2025-12-01": 1440
+      "2025-12-02": 1440
     }
   },
   {
@@ -415,10 +415,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.23%",
     "time": 12936,
-    "timeDay": 311,
-    "timeWeek": 356,
-    "timeMonth": 34031,
-    "timeYear": 13247,
+    "timeDay": 275,
+    "timeWeek": 345,
+    "timeMonth": 31939,
+    "timeYear": 13283,
     "dailyMinutesDown": {
       "2026-04-06": 165,
       "2026-04-07": 661,
